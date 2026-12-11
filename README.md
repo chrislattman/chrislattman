@@ -40,8 +40,8 @@ Topics that I've covered:
 - [GitHub Actions](https://github.com/chrislattman/blogging-project) and [GitLab CI/CD](https://gitlab.com/chrislattman/blogging-project)
 - [Multithreaded socket programming](https://github.com/chrislattman/webserver)
   - [Bare-metal C](https://github.com/chrislattman/test-bare-metal-pico-webserver) FreeRTOS and lwIP web server for the Raspberry Pi Pico 2 W board
-  - [Bare-metal Rust](https://github.com/chrislattman/test-bare-metal-pico-rs-webserver) embassy-net (embassy and smoltcp) web server for the Raspberry Pi Pico 2 W board
-  - QEMU AArch64 "virt" machine [bare-metal C](https://github.com/chrislattman/test-qemu-arm-virt-webserver) (FreeRTOS + lwIP) and [bare-metal Rust](https://github.com/chrislattman/test-qemu-arm-virt-rs-webserver) (embassy-net) projects
+  - [Bare-metal Rust](https://github.com/chrislattman/test-bare-metal-pico-webserver-rs) embassy-net (embassy and smoltcp) web server for the Raspberry Pi Pico 2 W board
+  - QEMU AArch64 "virt" machine [bare-metal C](https://github.com/chrislattman/test-qemu-arm-virt-webserver) (FreeRTOS + lwIP) and [bare-metal Rust](https://github.com/chrislattman/test-qemu-arm-virt-webserver-rs) (embassy-net) projects
   - [Bare-metal C](https://github.com/chrislattman/test-xilinx-zynq-7000-webserver) FreeRTOS and lwIP web server for the Arty Z7-20 board
 - [Remote procedure calls](https://github.com/chrislattman/test-rpc)
   - Also includes a little bit of Frida
